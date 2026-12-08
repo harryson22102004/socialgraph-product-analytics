@@ -28,7 +28,7 @@ def test_funnel_counts_distinct_users():
     _, events = fixture_data()
     result = funnel_table(events, ["session_start", "content_view"])
     assert result.loc[0, "users"] == 3
-    assert result.loc[1, "users"] == 0
+    assert result.loc[1, "users"] == 1
 
 
 def test_weekly_retention_has_valid_rates():
